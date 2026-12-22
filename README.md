@@ -62,7 +62,9 @@ the interface quiet; terminal and diagnostic colors are adapted as well.
 
 To install, copy `themes/paper-palette-dark-theme.json` into `~/.config/zed/themes/`,
 then choose **Pens & Highlighters Dark** using `theme selector: toggle` in Zed's
-command palette. The light theme is unchanged.
+command palette. For a pure black (`#000000`) background variant, copy
+`themes/paper-palette-pure-dark-theme.json` and choose **Pens & Highlighters Pure Dark**.
+The light theme is unchanged.
 
 ## Heritage
 
